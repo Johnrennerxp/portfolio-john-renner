@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Curriculum Vitae — John Renner Ximenes de Paulo</title>
+  <title>Currículo Executivo — John Renner Ximenes de Paulo</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -11,6 +11,7 @@
   <style>
     :root {
       --primary: #004de6;
+      --primary-dark: #0036b8;
       --slate-900: #0f172a;
       --slate-800: #1e293b;
       --slate-700: #334155;
@@ -18,6 +19,7 @@
       --slate-500: #64748b;
       --slate-200: #e2e8f0;
       --slate-100: #f8fafc;
+      --border-color: #e2e8f0;
     }
 
     * {
@@ -27,17 +29,18 @@
     }
 
     body {
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       color: var(--slate-800);
-      background: #eaedf2;
-      line-height: 1.5;
-      font-size: 13.5px;
-      padding: 30px 15px;
+      background: #f1f5f9;
+      line-height: 1.45;
+      font-size: 13px;
+      padding: 24px 16px;
+      -webkit-font-smoothing: antialiased;
     }
 
     .top-toolbar {
-      max-width: 900px;
-      margin: 0 auto 20px;
+      max-width: 860px;
+      margin: 0 auto 16px;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -47,29 +50,29 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 10px 22px;
+      padding: 9px 20px;
       background: var(--primary);
       color: #fff;
       border: none;
-      border-radius: 24px;
+      border-radius: 20px;
       font-weight: 700;
-      font-size: 14px;
+      font-size: 13.5px;
       cursor: pointer;
       text-decoration: none;
-      box-shadow: 0 4px 12px rgba(0, 77, 230, 0.3);
-      transition: all 0.2s;
+      box-shadow: 0 4px 12px rgba(0, 77, 230, 0.25);
+      transition: all 0.2s ease;
     }
 
     .btn-action:hover {
-      background: #0036b8;
-      transform: translateY(-2px);
+      background: var(--primary-dark);
+      transform: translateY(-1px);
     }
 
     .btn-back {
       background: #fff;
       color: var(--slate-700);
       border: 1px solid var(--slate-200);
-      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+      box-shadow: 0 2px 5px rgba(0,0,0,0.04);
     }
 
     .btn-back:hover {
@@ -78,52 +81,59 @@
     }
 
     .cv-paper {
-      max-width: 900px;
+      max-width: 860px;
       margin: 0 auto;
-      background: #fff;
-      padding: 44px 50px;
-      border-radius: 12px;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      background: #ffffff;
+      padding: 36px 44px;
+      border-radius: 10px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+      border: 1px solid #e2e8f0;
     }
 
+    /* Header Compacto & Executivo */
     .cv-header {
       display: flex;
-      gap: 26px;
+      gap: 20px;
       align-items: center;
-      padding-bottom: 24px;
+      padding-bottom: 18px;
       border-bottom: 2px solid var(--primary);
-      margin-bottom: 24px;
+      margin-bottom: 18px;
     }
 
     .cv-avatar {
-      width: 100px;
-      height: 100px;
-      border-radius: 16px;
+      width: 88px;
+      height: 88px;
+      border-radius: 12px;
       object-fit: cover;
-      border: 3px solid var(--primary);
+      border: 2px solid var(--primary);
       flex-shrink: 0;
     }
 
+    .cv-header-text {
+      flex: 1;
+    }
+
     .cv-header-text h1 {
-      font-size: 26px;
+      font-size: 24px;
       font-weight: 800;
       color: var(--slate-900);
       line-height: 1.15;
+      letter-spacing: -0.02em;
     }
 
     .cv-header-text h2 {
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 700;
       color: var(--primary);
-      margin-top: 4px;
-      margin-bottom: 10px;
+      margin: 3px 0 8px;
+      letter-spacing: -0.01em;
     }
 
     .cv-contact-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 16px;
-      font-size: 12.5px;
+      gap: 14px;
+      font-size: 12px;
       color: var(--slate-600);
       font-weight: 600;
     }
@@ -131,15 +141,19 @@
     .cv-contact-item {
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 5px;
     }
 
     .cv-contact-item i {
       color: var(--primary);
+      font-size: 11px;
     }
 
+    /* Seções */
     .cv-section {
-      margin-bottom: 22px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
 
     .cv-section:last-child {
@@ -147,7 +161,7 @@
     }
 
     .cv-section-title {
-      font-size: 14px;
+      font-size: 12.5px;
       font-weight: 800;
       color: var(--slate-900);
       text-transform: uppercase;
@@ -155,24 +169,27 @@
       display: flex;
       align-items: center;
       gap: 8px;
-      padding-bottom: 6px;
+      padding-bottom: 4px;
       border-bottom: 1.5px solid var(--slate-200);
-      margin-bottom: 14px;
+      margin-bottom: 10px;
     }
 
     .cv-section-title i {
       color: var(--primary);
+      font-size: 12px;
     }
 
     .cv-summary {
-      font-size: 13px;
+      font-size: 12.5px;
       color: var(--slate-700);
-      line-height: 1.6;
+      line-height: 1.5;
     }
 
+    /* Itens de Experiência */
     .cv-item {
-      margin-bottom: 16px;
+      margin-bottom: 12px;
       break-inside: avoid;
+      page-break-inside: avoid;
     }
 
     .cv-item:last-child {
@@ -182,8 +199,8 @@
     .cv-item-header {
       display: flex;
       justify-content: space-between;
-      align-items: flex-start;
-      margin-bottom: 4px;
+      align-items: center;
+      margin-bottom: 3px;
     }
 
     .cv-item-title-box {
@@ -193,96 +210,93 @@
     }
 
     .cv-company-logo {
-      width: 26px;
-      height: 26px;
+      width: 32px;
+      height: 32px;
       border-radius: 6px;
       object-fit: contain;
       border: 1px solid var(--slate-200);
-      background: #fff;
+      background: #ffffff;
+      padding: 2px;
+      flex-shrink: 0;
     }
 
     .cv-item-title {
-      font-size: 13.5px;
+      font-size: 13px;
       font-weight: 800;
       color: var(--slate-900);
     }
 
     .cv-item-company {
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 700;
       color: var(--primary);
     }
 
     .cv-item-date {
-      font-size: 11.5px;
+      font-size: 11px;
       font-weight: 700;
-      color: var(--slate-500);
+      color: var(--slate-600);
       background: var(--slate-100);
-      padding: 3px 10px;
-      border-radius: 12px;
+      padding: 2px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--slate-200);
       white-space: nowrap;
     }
 
     .cv-bullets {
       list-style: none;
-      margin-top: 6px;
+      margin-top: 3px;
       display: flex;
       flex-direction: column;
-      gap: 4px;
+      gap: 2px;
     }
 
     .cv-bullets li {
       position: relative;
       padding-left: 14px;
-      font-size: 12.5px;
+      font-size: 12px;
       color: var(--slate-700);
-      line-height: 1.45;
+      line-height: 1.38;
     }
 
     .cv-bullets li::before {
       content: '•';
       position: absolute;
-      left: 2px;
+      left: 3px;
       color: var(--primary);
-      font-size: 14px;
+      font-size: 13px;
+      line-height: 1;
+      top: 1px;
     }
 
-    .cv-skills-grid {
+    /* Formação Acadêmica Direta (2 Colunas Limpas) */
+    .cv-edu-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
     }
 
-    .cv-skill-box {
-      background: var(--slate-100);
-      padding: 10px 14px;
-      border-radius: 8px;
+    .cv-edu-card {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 10px;
+      background: #fafbfd;
       border: 1px solid var(--slate-200);
-    }
-
-    .cv-skill-box h4 {
-      font-size: 12px;
-      font-weight: 800;
-      color: var(--primary);
-      margin-bottom: 4px;
-    }
-
-    .cv-skill-box p {
-      font-size: 11.5px;
-      color: var(--slate-700);
-      line-height: 1.4;
+      border-radius: 8px;
+      break-inside: avoid;
     }
 
     .cv-edu-logo-box {
-      width: 28px;
-      height: 28px;
+      width: 36px;
+      height: 36px;
       border-radius: 6px;
       border: 1px solid var(--slate-200);
       background: #ffffff;
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 3px;
+      padding: 2px;
       flex-shrink: 0;
     }
 
@@ -298,22 +312,108 @@
       object-fit: contain;
     }
 
+    .cv-edu-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .cv-edu-title {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--slate-900);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .cv-edu-sub {
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--slate-600);
+    }
+
+    .cv-edu-status {
+      font-size: 9.5px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    /* Destaques & Premiação (Compacto) */
+    .cv-highlights-box {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      font-size: 11.5px;
+      color: var(--slate-700);
+    }
+
+    .cv-highlight-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+      line-height: 1.35;
+    }
+
+    .cv-highlight-item i {
+      color: var(--primary);
+      margin-top: 3px;
+      font-size: 11px;
+      flex-shrink: 0;
+    }
+
+    /* Competências & Tecnologias (3 Colunas) */
+    .cv-skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .cv-skill-box {
+      background: var(--slate-100);
+      padding: 7px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--slate-200);
+    }
+
+    .cv-skill-box h4 {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 2px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .cv-skill-box p {
+      font-size: 10.5px;
+      color: var(--slate-700);
+      line-height: 1.35;
+    }
+
+    /* =========================================================
+       PRINT / PDF SPECIFIC - ENXUTO, LIMPO E IMPRESSIONANTE
+       ========================================================= */
     @media print {
       @page {
         size: A4 portrait;
-        margin: 10mm 12mm;
+        margin: 10mm 12mm 10mm 12mm;
       }
+
       html, body {
         background: #ffffff !important;
         color: #0f172a !important;
         padding: 0 !important;
         margin: 0 !important;
+        font-size: 10.5pt !important;
+        line-height: 1.38 !important;
         -webkit-print-color-adjust: exact !important;
         print-color-adjust: exact !important;
       }
+
       .top-toolbar {
         display: none !important;
       }
+
       .cv-paper {
         padding: 0 !important;
         margin: 0 !important;
@@ -322,84 +422,119 @@
         max-width: 100% !important;
         width: 100% !important;
       }
+
       .cv-header {
-        padding-bottom: 16px !important;
-        margin-bottom: 16px !important;
+        padding-bottom: 12px !important;
+        margin-bottom: 12px !important;
         border-bottom: 2px solid var(--primary) !important;
       }
+
       .cv-avatar {
-        width: 80px !important;
-        height: 80px !important;
-        border-radius: 12px !important;
+        width: 72px !important;
+        height: 72px !important;
+        border-radius: 10px !important;
       }
+
       .cv-header-text h1 {
-        font-size: 20px !important;
+        font-size: 19pt !important;
       }
+
       .cv-header-text h2 {
-        font-size: 12px !important;
-        margin-bottom: 6px !important;
+        font-size: 11pt !important;
+        margin: 2px 0 6px !important;
       }
+
       .cv-contact-row {
-        gap: 12px !important;
-        font-size: 11px !important;
+        gap: 10px !important;
+        font-size: 9.5pt !important;
       }
+
       .cv-section {
-        margin-bottom: 14px !important;
+        margin-bottom: 12px !important;
         break-inside: avoid;
         page-break-inside: avoid;
       }
+
       .cv-section-title {
-        font-size: 12px !important;
-        margin-bottom: 8px !important;
-        padding-bottom: 4px !important;
+        font-size: 10.5pt !important;
+        margin-bottom: 6px !important;
+        padding-bottom: 3px !important;
       }
-      .cv-item {
-        margin-bottom: 10px !important;
-        break-inside: avoid;
-        page-break-inside: avoid;
-      }
-      .cv-item-title {
-        font-size: 12px !important;
-      }
-      .cv-item-company {
-        font-size: 11px !important;
-      }
-      .cv-item-date {
-        font-size: 10px !important;
-        padding: 2px 6px !important;
-      }
-      .cv-bullets li {
-        font-size: 11px !important;
-        line-height: 1.35 !important;
-      }
+
       .cv-summary {
-        font-size: 11px !important;
+        font-size: 9.5pt !important;
         line-height: 1.4 !important;
       }
-      .cv-skills-grid {
-        gap: 8px !important;
+
+      .cv-item {
+        margin-bottom: 8px !important;
+        break-inside: avoid;
+        page-break-inside: avoid;
       }
+
       .cv-company-logo {
-        width: 36px !important;
-        height: 36px !important;
-        border-radius: 6px !important;
+        width: 30px !important;
+        height: 30px !important;
       }
+
+      .cv-item-title {
+        font-size: 10.5pt !important;
+      }
+
+      .cv-item-company {
+        font-size: 9.5pt !important;
+      }
+
+      .cv-item-date {
+        font-size: 8.5pt !important;
+        padding: 1px 6px !important;
+      }
+
+      .cv-bullets li {
+        font-size: 9pt !important;
+        line-height: 1.35 !important;
+      }
+
+      .cv-edu-grid {
+        gap: 6px !important;
+      }
+
+      .cv-edu-card {
+        padding: 6px 8px !important;
+      }
+
       .cv-edu-logo-box {
-        width: 38px !important;
-        height: 38px !important;
-        border-radius: 6px !important;
+        width: 30px !important;
+        height: 30px !important;
       }
-      .cv-edu-logo-box.uninta {
-        padding: 5px !important;
+
+      .cv-edu-title {
+        font-size: 9.5pt !important;
       }
+
+      .cv-edu-sub {
+        font-size: 8.5pt !important;
+      }
+
+      .cv-highlights-box {
+        gap: 6px !important;
+        font-size: 9pt !important;
+      }
+
+      .cv-skills-grid {
+        gap: 6px !important;
+      }
+
       .cv-skill-box {
-        padding: 6px 10px !important;
+        padding: 5px 8px !important;
       }
+
       .cv-skill-box h4 {
-        font-size: 10.5px !important;
+        font-size: 9pt !important;
       }
+
       .cv-skill-box p {
-        font-size: 9.5px !important;
+        font-size: 8.5pt !important;
       }
     }
   </style>
@@ -421,20 +556,21 @@
       <img src="assets/images/john-renner-profile.jpg" alt="John Renner" class="cv-avatar">
       <div class="cv-header-text">
         <h1>John Renner Ximenes de Paulo</h1>
-        <h2>Client Project Manager • Gerente de Processos e Projetos • CS, Marketing & Sales</h2>
+        <h2>Client Project Manager • Gerente de Processos & Projetos • CS & Sales</h2>
         <div class="cv-contact-row">
           <div class="cv-contact-item"><i class="fa-solid fa-phone"></i> (88) 99240-8599</div>
           <div class="cv-contact-item"><i class="fa-solid fa-envelope"></i> johnrenneradm@gmail.com</div>
           <div class="cv-contact-item"><i class="fa-solid fa-location-dot"></i> Sobral - CE (Atuação Remota / Híbrida)</div>
+          <div class="cv-contact-item"><i class="fa-solid fa-award"></i> Mentor PMI-SC</div>
         </div>
       </div>
     </header>
 
-    <!-- Resumo Executivo -->
+    <!-- Resumo Executivo Direto -->
     <section class="cv-section">
-      <h3 class="cv-section-title"><i class="fa-solid fa-user-tie"></i> Resumo Executivo</h3>
+      <h3 class="cv-section-title"><i class="fa-solid fa-user-tie"></i> Resumo Profissional</h3>
       <p class="cv-summary">
-        Profissional com sólida trajetória em <strong>Gerenciamento de Processos e Projetos de Clientes (Client Project Management & BPM)</strong>, <strong>Customer Success (CS)</strong>, <strong>Marketing de Performance</strong> e <strong>Operações Comerciais (Sales Ops)</strong>. Atuação orientada a resultados e escalabilidade, unindo a metodologia do Project Management Institute (PMI) a frameworks ágeis (Scrum, Kanban, BPM), implantação de CRM automatizado e retenção ativa de receita (NPS, CSAT, Health Score e LTV). Experiência comprovada em liderança de equipes multidisciplinares e governança de ponta a ponta com clientes corporativos.
+        Profissional com sólida trajetória em <strong>Gerenciamento de Processos e Projetos de Clientes (Client Project Management & BPM)</strong>, <strong>Customer Success (CS)</strong> e <strong>Aceleração de Receita (Sales Ops)</strong>. Conduz desde o <em>onboarding</em> e parametrização de CRMs até o controle rigoroso de entregáveis (SLAs, escopo e prazos) e retenção ativa de contas (NPS, CSAT, Health Score e combate ao churn). Mentor no Project Management Institute (PMI-SC), aplicando metodologias ágeis (Scrum, Kanban) e foco em ROI para tomadores de decisão.
       </p>
     </section>
 
@@ -442,7 +578,7 @@
     <section class="cv-section">
       <h3 class="cv-section-title"><i class="fa-solid fa-briefcase"></i> Experiência Profissional</h3>
 
-      <!-- ADVLeads -->
+      <!-- 1. ADVLeads -->
       <div class="cv-item">
         <div class="cv-item-header">
           <div class="cv-item-title-box">
@@ -452,180 +588,180 @@
               <div class="cv-item-company">ADVLeads • Tempo Integral</div>
             </div>
           </div>
-          <span class="cv-item-date">Mai 2026 – O momento</span>
+          <span class="cv-item-date">Mai 2026 – Atual</span>
         </div>
         <ul class="cv-bullets">
-          <li>Gestão e coordenação direta de processos e projetos de clientes estratégicos em marketing jurídico e geração de oportunidades em todo o Brasil.</li>
-          <li>Estruturação de fluxos operacionais, cronogramas, SLAs de entrega, integração entre Customer Success, tráfego pago e equipes comerciais dos escritórios parceiros.</li>
-          <li>Acompanhamento de métricas de retorno sobre investimento (ROI), mitigação de riscos operacionais e retenção de contratos.</li>
+          <li>Gestão de ponta a ponta dos projetos de clientes estratégicos em marketing jurídico e captação de oportunidades.</li>
+          <li>Estruturação de esteiras de entrega, cronogramas, SLAs contratuais e governança com sócios dos escritórios.</li>
+          <li>Integração entre Customer Success, tráfego pago e times comerciais, garantindo previsibilidade de ROI.</li>
         </ul>
       </div>
 
-      <!-- PMI Santa Catarina -->
+      <!-- 2. PMI Santa Catarina -->
       <div class="cv-item">
         <div class="cv-item-header">
           <div class="cv-item-title-box">
-            <img src="assets/images/logos/logo-pmi.png" class="cv-company-logo" alt="PMI">
+            <img src="assets/images/logos/logo-pmi.png" class="cv-company-logo" alt="PMI-SC">
             <div>
               <div class="cv-item-title">Mentor de Processos & Projetos (Process & Project Management Mentor)</div>
               <div class="cv-item-company">PMI Santa Catarina Chapter • Híbrido</div>
             </div>
           </div>
-          <span class="cv-item-date">Nov 2026 – O momento</span>
+          <span class="cv-item-date">Nov 2026 – Atual</span>
         </div>
         <ul class="cv-bullets">
-          <li>Mentoria executiva na aplicação das melhores práticas de gestão de projetos sob os padrões globais do Project Management Institute (PMI).</li>
-          <li>Orientação a gerentes de projeto na estruturação de governança preditiva e ágil (PMBOK, Scrum, Kanban), gestão de escopo e alinhamento de expectativas.</li>
+          <li>Mentoria corporativa com base nas melhores práticas do PMBOK, gestão por processos (BPM) e métodos ágeis (Scrum/Kanban).</li>
+          <li>Capacitação em governança, mitigação de riscos e alinhamento estratégico com stakeholders.</li>
         </ul>
       </div>
 
-      <!-- Urano.PRO -->
+      <!-- 3. Urano.PRO -->
       <div class="cv-item">
         <div class="cv-item-header">
           <div class="cv-item-title-box">
             <img src="assets/images/logos/logo-urano.png" class="cv-company-logo" alt="Urano.PRO">
             <div>
-              <div class="cv-item-title">Account Product — Growth e CRM</div>
-              <div class="cv-item-company">Urano.PRO • Tempo Integral · São Paulo, Brasil</div>
+              <div class="cv-item-title">Account Product – Growth & CRM</div>
+              <div class="cv-item-company">Urano.PRO • São Paulo, Brasil</div>
             </div>
           </div>
           <span class="cv-item-date">Jan 2025 – Mai 2026</span>
         </div>
         <ul class="cv-bullets">
-          <li>Condução de onboarding e treinamentos de clientes, implantação de CRM, pipelines, automações e fluxos operacionais escaláveis.</li>
-          <li>Gestão de riscos e anti-churn com acompanhamento ativo de Health Score, NPS, CSAT, CAC, LTV e ROI.</li>
+          <li>Condução de onboarding e treinamentos consultivos, garantindo rápida adoção de CRM e ferramentas da plataforma.</li>
+          <li>Estruturação de pipelines comerciais, automações e esteiras operacionais personalizadas à rotina de cada cliente.</li>
+          <li>Gestão ativa de anti-churn baseada em Health Score, NPS e CSAT, além de análise de CAC e LTV.</li>
         </ul>
       </div>
 
-      <!-- 4juris Marketing -->
+      <!-- 4. 4Juris Marketing -->
       <div class="cv-item">
         <div class="cv-item-header">
           <div class="cv-item-title-box">
-            <img src="assets/images/logos/logo-4juris.png" class="cv-company-logo" alt="4juris">
+            <img src="assets/images/logos/logo-4juris.png" class="cv-company-logo" alt="4Juris">
             <div>
-              <div class="cv-item-title">Gerente de Performance — Marketing / Account Manager CS Pleno</div>
+              <div class="cv-item-title">Gerente de Performance & Vendas</div>
               <div class="cv-item-company">4juris Marketing</div>
             </div>
           </div>
-          <span class="cv-item-date">Jun 2023 – Jan 2025</span>
+          <span class="cv-item-date">Out 2023 – Jan 2025</span>
         </div>
         <ul class="cv-bullets">
-          <li>Liderança de estratégias comerciais e funis de marketing de alta conversão para escritórios jurídicos.</li>
-          <li>Monitoramento de KPIs de sucesso do cliente, execução de planos de expansão (Upsell/Cross-sell) e desenvolvimento de playbooks no CRM.</li>
+          <li>Liderança de estratégias comerciais e funis de marketing de alta conversão para escritórios jurídicos parceiros.</li>
+          <li>Implantação de esteiras de atendimento, playbooks de vendas e monitoramento de KPIs de sucesso do cliente.</li>
         </ul>
       </div>
 
-      <!-- Oxigênio Comunicação -->
+      <!-- 5. Oxigênio Comunicação -->
       <div class="cv-item">
         <div class="cv-item-header">
           <div class="cv-item-title-box">
             <img src="assets/images/logos/logo-oxigenio.png" class="cv-company-logo" alt="Oxigênio">
             <div>
               <div class="cv-item-title">Customer Success Senior</div>
-              <div class="cv-item-company">Oxigênio Comunicação e Marketing Digital · São Paulo (Híbrido)</div>
+              <div class="cv-item-company">Oxigênio Comunicação e Marketing Digital · São Paulo</div>
             </div>
           </div>
           <span class="cv-item-date">Ago 2022 – Ago 2023</span>
         </div>
         <ul class="cv-bullets">
-          <li>Gestão de atendimento, produção e controle de prazos e qualidade em projetos internos e de clientes.</li>
+          <li>Gestão de contas corporativas, alinhamento de entregáveis, controle de prazos e implantação de padrões de qualidade.</li>
         </ul>
       </div>
     </section>
 
-    <!-- Formação Acadêmica & Educação Executiva -->
+    <!-- Formação Acadêmica (Direta, 2 Colunas Limpas) -->
     <section class="cv-section">
-      <h3 class="cv-section-title"><i class="fa-solid fa-graduation-cap"></i> Formação Acadêmica</h3>
-
-      <div class="cv-item">
-        <div class="cv-item-header">
-          <div class="cv-item-title-box">
-            <div class="cv-edu-logo-box">
-              <img src="assets/images/logos/logo-f5.png" class="cv-edu-logo-img" alt="Faculdade F5">
-            </div>
-            <div>
-              <div class="cv-item-title">Graduação em Direito (Bacharelado)</div>
-              <div class="cv-item-company">Faculdade F5 • Foco em Direito Empresarial, Contratos e Compliance</div>
-            </div>
+      <h3 class="cv-section-title"><i class="fa-solid fa-graduation-cap"></i> Formação Acadêmica & Educação Executiva</h3>
+      <div class="cv-edu-grid">
+        <!-- 1. Direito F5 -->
+        <div class="cv-edu-card">
+          <div class="cv-edu-logo-box">
+            <img src="assets/images/logos/logo-f5.png" class="cv-edu-logo-img" alt="Faculdade F5">
           </div>
-          <span class="cv-item-date">2026 – 2031 (Em Andamento)</span>
+          <div class="cv-edu-info">
+            <div class="cv-edu-title">Bacharelado em Direito</div>
+            <div class="cv-edu-sub">Faculdade F5 (Foco Empresarial & Compliance)</div>
+            <div class="cv-edu-status">2026 – 2031 • Em Andamento</div>
+          </div>
         </div>
-      </div>
 
-      <div class="cv-item">
-        <div class="cv-item-header">
-          <div class="cv-item-title-box">
-            <div class="cv-edu-logo-box uninta">
-              <img src="assets/images/logos/logo-uninta.png" class="cv-edu-logo-img" alt="UNINTA">
-            </div>
-            <div>
-              <div class="cv-item-title">Pós-Graduação em Gestão Estratégica Empresarial</div>
-              <div class="cv-item-company">UNINTA • Planejamento Estratégico, Liderança e Governança Corporativa</div>
-            </div>
+        <!-- 2. Pós Gestão Estratégica UNINTA -->
+        <div class="cv-edu-card">
+          <div class="cv-edu-logo-box uninta">
+            <img src="assets/images/logos/logo-uninta.png" class="cv-edu-logo-img" alt="UNINTA">
           </div>
-          <span class="cv-item-date">2025 – 2026 (Em Andamento)</span>
+          <div class="cv-edu-info">
+            <div class="cv-edu-title">Pós em Gestão Estratégica Empresarial</div>
+            <div class="cv-edu-sub">UNINTA (Planejamento, OKRs & Governança)</div>
+            <div class="cv-edu-status">2025 – 2026 • Em Andamento</div>
+          </div>
         </div>
-      </div>
 
-      <div class="cv-item">
-        <div class="cv-item-header">
-          <div class="cv-item-title-box">
-            <div class="cv-edu-logo-box uninta">
-              <img src="assets/images/logos/logo-uninta.png" class="cv-edu-logo-img" alt="UNINTA">
-            </div>
-            <div>
-              <div class="cv-item-title">Pós-Graduação em Gestão de Marketing e Comunicação</div>
-              <div class="cv-item-company">UNINTA • Growth Marketing, Branding e Estratégias Omnichannel</div>
-            </div>
+        <!-- 3. Pós Marketing UNINTA -->
+        <div class="cv-edu-card">
+          <div class="cv-edu-logo-box uninta">
+            <img src="assets/images/logos/logo-uninta.png" class="cv-edu-logo-img" alt="UNINTA">
           </div>
-          <span class="cv-item-date">2025 – 2026 (Em Andamento)</span>
+          <div class="cv-edu-info">
+            <div class="cv-edu-title">Pós em Gestão de Marketing & Comunicação</div>
+            <div class="cv-edu-sub">UNINTA (Growth Marketing & Omnichannel)</div>
+            <div class="cv-edu-status">2025 – 2026 • Em Andamento</div>
+          </div>
         </div>
-      </div>
 
-      <div class="cv-item">
-        <div class="cv-item-header">
-          <div class="cv-item-title-box">
-            <div class="cv-edu-logo-box">
-              <img src="assets/images/logos/logo-anhanguera.png" class="cv-edu-logo-img" alt="Anhanguera">
-            </div>
-            <div>
-              <div class="cv-item-title">Graduação em Administração de Empresas</div>
-              <div class="cv-item-company">Faculdade Anhanguera • Gestão de Operações, BPM e Finanças Corporativas</div>
-            </div>
+        <!-- 4. Administração Anhanguera -->
+        <div class="cv-edu-card">
+          <div class="cv-edu-logo-box">
+            <img src="assets/images/logos/logo-anhanguera.png" class="cv-edu-logo-img" alt="Anhanguera">
           </div>
-          <span class="cv-item-date">2018 – 2021 (Concluído)</span>
+          <div class="cv-edu-info">
+            <div class="cv-edu-title">Graduação em Administração de Empresas</div>
+            <div class="cv-edu-sub">Faculdade Anhanguera (Operações & BPM)</div>
+            <div class="cv-edu-status">2018 – 2021 • Concluído</div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Projetos & Reconhecimentos -->
+    <!-- Destaques & Premiação (1 Linha por Item) -->
     <section class="cv-section">
-      <h3 class="cv-section-title"><i class="fa-solid fa-award"></i> Projetos de Destaque & Premiações</h3>
-      <div class="cv-summary">
-        • <strong>Premiação Melhores do Ano 2025:</strong> Troféu de Destaque Executivo por resultados excepcionais (Grupo Veritas & Urano.PRO).<br>
-        • <strong>Facit Soluções Empresariais:</strong> Capacitação comercial presencial e implantação de Business Intelligence (BI).<br>
-        • <strong>Leite Advocacia (Alagoas):</strong> Gestão de lançamento com foco em escala e fechamento de contratos corporativos.<br>
-        • <strong>Ezequias Lima Advocacia:</strong> Formação de equipe comercial, CRM, tráfego pago e estruturação de pipeline.<br>
-        • <strong>Dra. Ana Cláudia (Vice-Pres. OAB/MG):</strong> Treinamento comercial por KPIs e estratégias de Growth Marketing.<br>
-        • <strong>Publicação no JusBrasil:</strong> Artigo sobre Análise SWOT aplicada à performance comercial no setor jurídico.
+      <h3 class="cv-section-title"><i class="fa-solid fa-award"></i> Destaques & Reconhecimentos</h3>
+      <div class="cv-highlights-box">
+        <div class="cv-highlight-item">
+          <i class="fa-solid fa-trophy"></i>
+          <div><strong>Prêmio Melhores do Ano 2025:</strong> Troféu de Destaque Executivo por resultados de ponta (Grupo Veritas & Urano.PRO).</div>
+        </div>
+        <div class="cv-highlight-item">
+          <i class="fa-solid fa-chart-line"></i>
+          <div><strong>Facit Soluções:</strong> Treinamento de equipes e implantação de Business Intelligence (BI) e dashboards.</div>
+        </div>
+        <div class="cv-highlight-item">
+          <i class="fa-solid fa-briefcase"></i>
+          <div><strong>Leite Advocacia (AL) & Ezequias Lima (CE):</strong> Reestruturação de pipelines de vendas e esteiras de conversão.</div>
+        </div>
+        <div class="cv-highlight-item">
+          <i class="fa-solid fa-newspaper"></i>
+          <div><strong>Publicação no JusBrasil:</strong> Autor de artigo sobre Análise SWOT aplicada à eficiência comercial jurídica.</div>
+        </div>
       </div>
     </section>
 
-    <!-- Competências Técnicas -->
+    <!-- Competências & Tecnologias (3 Colunas Enxutas) -->
     <section class="cv-section">
-      <h3 class="cv-section-title"><i class="fa-solid fa-screwdriver-wrench"></i> Competências Técnicas & Metodologias</h3>
+      <h3 class="cv-section-title"><i class="fa-solid fa-screwdriver-wrench"></i> Competências & Ferramentas</h3>
       <div class="cv-skills-grid">
         <div class="cv-skill-box">
-          <h4>Gestão de Processos & Projetos</h4>
-          <p>PMI (PMBOK), Modelagem BPM, Ciclos PDCA/PDSA/SDCA, Metodologias Ágeis (Scrum, Kanban), ClickUp.</p>
+          <h4>Processos & Projetos</h4>
+          <p>PMI (PMBOK), Modelagem BPM, Ciclos PDCA/PDSA/SDCA, Scrum, Kanban, ClickUp.</p>
         </div>
         <div class="cv-skill-box">
-          <h4>Customer Success & Retenção</h4>
-          <p>CSM, Onboarding, Playbooks de Atendimento, Health Score, Anti-churn, NPS e CSAT.</p>
+          <h4>Customer Success</h4>
+          <p>Onboarding Estratégico, Playbooks, Health Score, Gestão Anti-Churn, NPS e CSAT.</p>
         </div>
         <div class="cv-skill-box">
-          <h4>Marketing, CRM & Vendas</h4>
-          <p>Salesforce, RD Station, Looker Studio, Funis de Conversão, SPIN Selling, Negociações B2B, CAC/LTV.</p>
+          <h4>Vendas, CRM & BI</h4>
+          <p>Salesforce, RD Station, Looker Studio, SPIN Selling, Negociações B2B, CAC/LTV.</p>
         </div>
       </div>
     </section>
@@ -637,7 +773,7 @@
       window.addEventListener('load', () => {
         setTimeout(() => {
           window.print();
-        }, 500);
+        }, 400);
       });
     }
   </script>
