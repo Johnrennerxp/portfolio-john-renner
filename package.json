@@ -1,0 +1,19 @@
+{
+  "name": "portfolio-john-renner",
+  "version": "1.0.0",
+  "description": "Portfólio Executivo de John Renner Ximenes de Paulo",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "serve": "node server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "growth",
+    "crm",
+    "pmi"
+  ],
+  "author": "John Renner",
+  "license": "ISC"
+}
