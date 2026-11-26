@@ -338,6 +338,7 @@ body {
   height: auto;
   aspect-ratio: 1/1;
   object-fit: cover;
+  object-position: center center;
   border-radius: 22px;
   box-shadow: var(--shadow-lg);
   border: 3px solid var(--white);
